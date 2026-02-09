@@ -1,0 +1,50 @@
+ *{
+
+    margin: 0;
+    padding: 0;
+    color: border-box;
+}
+.body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 2;
+    background-color: cornflowerblue;
+    color: blueviolet;
+}
+header{
+    background-color: cadetblue;
+    color: beige;
+    text-align: center;
+    padding: 15px;
+}
+/*padding-top: 15px;
+padding-bottom: 15px;
+
+or
+
+padding:15px 0 15px;*/
+#logos{
+    margin:0 0;
+}
+header nav{
+    background-color: cornflowerblue;   
+}
+header nav ul{
+    list-style: none;
+    display: flex;
+    
+
+}
+    background-color: #0f1111;
+}
+
+button {
+    background-color: #f08804;    
+}
+#logo {
+    color: #f08804;
+    font-size: 25px;
+}  
+
+a {
+    margin-right: 200px;
+}
